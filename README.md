@@ -4,7 +4,7 @@
 Stop tabbing back to the terminal to check on Claude Code. One glance at the pet tells you
 whether it's working, done, or waiting on you.
 
-![Agent Pet in action](assets/demo.gif)
+![Agent Pet glowing yellow while working, red when it needs you, and spinning green when done](assets/demo.gif)
 
 - 🔴 **red** (gently pulsing) — **needs you** (a permission prompt is waiting)
 - 🟡 **yellow** — working in the background
